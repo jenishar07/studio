@@ -13,8 +13,8 @@ import { useLocalStorage } from "@/hooks/useLocalStorage";
 import { BarChart2 } from "lucide-react";
 import PixelArtPencil from "@/components/art/PixelArtPencil";
 import PixelArtBook from "@/components/art/PixelArtBook";
-import PixelArtSleepingCat from "@/components/art/PixelArtSleepingCat";
 import PixelArtPottedPlant from "@/components/art/PixelArtPottedPlant";
+import PixelArtHeart from "@/components/art/PixelArtHeart";
 
 export default function Home() {
   const [tasks, setTasks] = useLocalStorage<Task[]>("tasks", []);
@@ -59,8 +59,11 @@ export default function Home() {
       <div className="absolute top-16 right-24 opacity-80 animate-float-slow animation-delay-2000">
         <PixelArtPottedPlant className="w-28 h-28 transform -rotate-6" />
       </div>
-      <div className="absolute bottom-12 left-16 opacity-80 animate-float-fast animation-delay-1000">
-        <PixelArtSleepingCat className="w-32 h-32 transform rotate-6" />
+      <div className="absolute bottom-16 left-24 opacity-80 animate-float-fast animation-delay-1000">
+        <PixelArtHeart className="w-24 h-24 transform rotate-6" />
+      </div>
+      <div className="absolute bottom-24 left-1/3 opacity-80 animate-float-slow animation-delay-1500">
+        <PixelArtPencil className="w-20 h-20 transform rotate-45" />
       </div>
       
       <Header />
