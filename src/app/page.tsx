@@ -16,6 +16,12 @@ export default function Home() {
   const [tasks, setTasks] = useLocalStorage<Task[]>("tasks", []);
   const [progress, setProgress] = useLocalStorage<Progress[]>("progress", []);
   const [key, setKey] = useState(0); // Used to force-remount quote component
+  const [isMounted, setIsMounted] = useState(false);
+
+  useEffect(() => {
+    setIsMounted(true);
+  }, []);
+
 
   const today = new Date().toISOString().split("T")[0];
 
@@ -44,10 +50,14 @@ export default function Home() {
     }
   }, [tasks]);
 
+  if (!isMounted) {
+    return null;
+  }
+
   return (
     <div className="flex min-h-screen w-full flex-col bg-background relative overflow-hidden">
       <div className="absolute bottom-24 left-1/3 opacity-80 animate-float-slow animation-delay-1500">
-        <Glasses className="w-24 h-24 text-foreground/20 transform rotate-12" />
+        <Glasses className="w-24 h-24 text-primary transform rotate-12" />
       </div>
       
       <Header />
