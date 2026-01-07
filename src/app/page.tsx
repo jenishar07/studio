@@ -48,14 +48,14 @@ export default function Home() {
 
   return (
     <div className="flex min-h-screen w-full flex-col bg-background relative overflow-hidden">
-      <div className="absolute top-1/4 left-1/4 -translate-x-1/2 -translate-y-1/2 opacity-20 animate-float-slow">
+      <div className="absolute top-1/4 left-1/4 -translate-x-1/2 -translate-y-1/2 opacity-30 animate-float-slow">
         <PixelArtPencil className="w-24 h-24 transform -rotate-12" />
       </div>
-       <div className="absolute bottom-1/4 right-1/4 translate-x-1/2 translate-y-1/2 opacity-20 animate-float-fast">
+       <div className="absolute bottom-1/4 right-1/4 translate-x-1/2 translate-y-1/2 opacity-30 animate-float-fast">
         <PixelArtBow className="w-32 h-32 transform rotate-12" />
       </div>
       <Header />
-      <main className="flex flex-1 flex-col gap-8 p-4 md:p-8 lg:p-12 z-10">
+      <main className="flex flex-1 flex-col gap-8 p-4 md:p-8 lg:p-12">
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-3">
           <div className="lg:col-span-2">
             <Timer addStudyTime={addStudyTime} />
@@ -75,7 +75,7 @@ export default function Home() {
           </CardContent>
         </Card>
       </main>
-      <footer className="p-4 text-center text-muted-foreground z-10">
+      <footer className="p-4 text-center text-muted-foreground">
         <p>Stay focused with Fously.</p>
       </footer>
     </div>
