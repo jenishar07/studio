@@ -60,7 +60,7 @@ export default function Home() {
         <PixelArtPottedPlant className="w-28 h-28 transform -rotate-6" />
       </div>
       <div className="absolute bottom-16 left-24 opacity-80 animate-float-fast animation-delay-1000">
-        <PixelArtHeart className="w-24 h-24 transform rotate-6" />
+        <PixelArtHeart className="w-20 h-20 transform rotate-6" />
       </div>
       <div className="absolute bottom-24 left-1/3 opacity-80 animate-float-slow animation-delay-1500">
         <PixelArtPencil className="w-20 h-20 transform rotate-45" />
