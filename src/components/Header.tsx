@@ -9,7 +9,7 @@ export default function Header() {
       <div className="flex items-center gap-2">
         <Leaf className="h-7 w-7 text-primary" />
         <h1 className="text-2xl font-bold text-foreground font-headline">
-          Zenith Study
+          Fously
         </h1>
       </div>
       <ThemeToggle />

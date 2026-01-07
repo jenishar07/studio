@@ -67,7 +67,7 @@ export default function Home() {
         </Card>
       </main>
       <footer className="p-4 text-center text-muted-foreground">
-        <p>Stay focused with Zenith Study.</p>
+        <p>Stay focused with Fously.</p>
       </footer>
     </div>
   );

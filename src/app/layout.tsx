@@ -4,7 +4,7 @@ import { Toaster } from "@/components/ui/toaster";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Zenith Study",
+  title: "Fously",
   description: "A minimal, aesthetic study timer and to-do list app for students.",
 };
 
