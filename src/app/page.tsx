@@ -13,6 +13,8 @@ import { useLocalStorage } from "@/hooks/useLocalStorage";
 import { BarChart2 } from "lucide-react";
 import PixelArtPencil from "@/components/art/PixelArtPencil";
 import PixelArtBook from "@/components/art/PixelArtBook";
+import PixelArtSleepingCat from "@/components/art/PixelArtSleepingCat";
+import PixelArtPottedPlant from "@/components/art/PixelArtPottedPlant";
 
 export default function Home() {
   const [tasks, setTasks] = useLocalStorage<Task[]>("tasks", []);
@@ -48,12 +50,19 @@ export default function Home() {
 
   return (
     <div className="flex min-h-screen w-full flex-col bg-background relative overflow-hidden">
-      <div className="absolute top-1/4 left-1/4 -translate-x-1/2 -translate-y-1/2 opacity-70 animate-float-slow">
+      <div className="absolute top-1/4 left-1/4 -translate-x-1/2 -translate-y-1/2 opacity-80 animate-float-slow">
         <PixelArtPencil className="w-24 h-24 transform -rotate-12" />
       </div>
-       <div className="absolute bottom-1/4 right-1/4 translate-x-1/2 translate-y-1/2 opacity-70 animate-float-fast">
+       <div className="absolute bottom-1/4 right-1/4 translate-x-1/2 translate-y-1/2 opacity-80 animate-float-fast">
         <PixelArtBook className="w-32 h-32 transform rotate-12" />
       </div>
+      <div className="absolute top-16 right-24 opacity-80 animate-float-slow animation-delay-2000">
+        <PixelArtPottedPlant className="w-28 h-28 transform -rotate-6" />
+      </div>
+      <div className="absolute bottom-12 left-16 opacity-80 animate-float-fast animation-delay-1000">
+        <PixelArtSleepingCat className="w-32 h-32 transform rotate-6" />
+      </div>
+      
       <Header />
       <main className="flex flex-1 flex-col gap-8 p-4 md:p-8 lg:p-12">
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-3">

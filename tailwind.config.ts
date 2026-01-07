@@ -106,5 +106,16 @@ export default {
       },
     },
   },
-  plugins: [require('tailwindcss-animate')],
+  plugins: [require('tailwindcss-animate'),
+    function ({ addUtilities }: { addUtilities: any }) {
+      addUtilities({
+        '.animation-delay-1000': {
+          'animation-delay': '1s',
+        },
+        '.animation-delay-2000': {
+          'animation-delay': '2s',
+        },
+      })
+    }
+  ],
 } satisfies Config;
