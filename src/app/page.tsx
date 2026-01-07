@@ -12,7 +12,7 @@ import type { Task, Progress } from "@/types";
 import { useLocalStorage } from "@/hooks/useLocalStorage";
 import { BarChart2 } from "lucide-react";
 import PixelArtPencil from "@/components/art/PixelArtPencil";
-import PixelArtBow from "@/components/art/PixelArtBow";
+import PixelArtBook from "@/components/art/PixelArtBook";
 
 export default function Home() {
   const [tasks, setTasks] = useLocalStorage<Task[]>("tasks", []);
@@ -48,11 +48,11 @@ export default function Home() {
 
   return (
     <div className="flex min-h-screen w-full flex-col bg-background relative overflow-hidden">
-      <div className="absolute top-1/4 left-1/4 -translate-x-1/2 -translate-y-1/2 opacity-30 animate-float-slow">
+      <div className="absolute top-1/4 left-1/4 -translate-x-1/2 -translate-y-1/2 opacity-70 animate-float-slow">
         <PixelArtPencil className="w-24 h-24 transform -rotate-12" />
       </div>
-       <div className="absolute bottom-1/4 right-1/4 translate-x-1/2 translate-y-1/2 opacity-30 animate-float-fast">
-        <PixelArtBow className="w-32 h-32 transform rotate-12" />
+       <div className="absolute bottom-1/4 right-1/4 translate-x-1/2 translate-y-1/2 opacity-70 animate-float-fast">
+        <PixelArtBook className="w-32 h-32 transform rotate-12" />
       </div>
       <Header />
       <main className="flex flex-1 flex-col gap-8 p-4 md:p-8 lg:p-12">
