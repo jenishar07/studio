@@ -8,6 +8,7 @@ import { Play, Pause, RotateCcw, Expand, TimerIcon } from "lucide-react";
 import CircularProgress from './CircularProgress';
 import FocusMode from '../focus/FocusMode';
 import { useToast } from "@/components/ui/use-toast";
+import PixelArtCherry from '../art/PixelArtCherry';
 
 const POMODORO_TIME = 25 * 60;
 const SHORT_BREAK_TIME = 5 * 60;
@@ -115,6 +116,9 @@ export default function Timer({ addStudyTime }: TimerProps) {
               <TabsTrigger value="long-break" className="rounded-lg">Long Break</TabsTrigger>
             </TabsList>
             <TabsContent value={mode} className="relative mt-8 flex items-center justify-center">
+              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 opacity-10 scale-150">
+                  <PixelArtCherry />
+              </div>
               <CircularProgress progress={progress} />
               <div className="absolute flex flex-col items-center">
                 <span className="text-6xl font-bold font-mono text-foreground tabular-nums">
