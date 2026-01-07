@@ -6,9 +6,8 @@ import { ScrollArea } from "@/components/ui/scroll-area";
 import AddTodoForm from './AddTodoForm';
 import TodoItem from './TodoItem';
 import type { Task } from '@/types';
-import { ListTodo } from 'lucide-react';
+import { ListTodo, Heart } from 'lucide-react';
 import { Button } from '../ui/button';
-import PixelArtCherry from '../art/PixelArtCherry';
 
 interface TodoListProps {
   tasks: Task[];
@@ -70,9 +69,7 @@ export default function TodoList({ tasks, setTasks }: TodoListProps) {
                 ))
             ) : (
                 <div className="text-center text-muted-foreground p-8 flex flex-col items-center gap-4">
-                    <div className="scale-150">
-                      <PixelArtCherry />
-                    </div>
+                    <Heart className="w-16 h-16 text-primary/80" fill="hsl(var(--primary))" />
                     <p className="mt-2">All tasks done! Great job!</p>
                 </div>
             )}
