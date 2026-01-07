@@ -10,8 +10,7 @@ import ProgressTracker from "@/components/progress/ProgressTracker";
 import MotivationalQuote from "@/components/MotivationalQuote";
 import type { Task, Progress } from "@/types";
 import { useLocalStorage } from "@/hooks/useLocalStorage";
-import { BarChart2, Glasses, Pencil, Heart, Cat, Notebook } from "lucide-react";
-import BowIcon from "@/components/art/BowIcon";
+import { BarChart2, Glasses, Pencil, Heart, Cat, Notebook, Sprout } from "lucide-react";
 
 export default function Home() {
   const [tasks, setTasks] = useLocalStorage<Task[]>("tasks", []);
@@ -71,7 +70,7 @@ export default function Home() {
         <Notebook className="w-20 h-20 text-primary transform rotate-12" />
       </div>
       <div className="absolute top-16 left-16 opacity-80 animate-float-fast">
-        <BowIcon className="w-20 h-20 text-primary/90 transform -rotate-6" />
+        <Sprout className="w-20 h-20 text-primary/90 transform -rotate-6" />
       </div>
       <div className="absolute bottom-24 left-1/3 opacity-70 animate-float-slow animation-delay-1500">
         <Glasses className="w-24 h-24 text-primary transform rotate-12" />
